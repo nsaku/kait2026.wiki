@@ -72,7 +72,7 @@
 
 # 主要なサイト
 
-[リンク公開用（要PW）](http://sakura-kagaku.net/kait/2025/)<br/>
+[リンク公開用（要PW）](http://sakura-kagaku.net/kait/2026/)<br/>
 
 [Google](https://google.co.jp)<br/>
 [MetaboAnalyst PCAやPLS](https://www.metaboanalyst.ca/)<br/>
