@@ -10,19 +10,22 @@
 
 ### 補足資料
 
-[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinkou_doutai.pdf)
-[令和7年厚生労働統計のあらまし（PDF）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)
+[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinkou_doutai.pdf)<br/>
+[令和7年厚生労働統計のあらまし（PDF）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)<br/>
 
-[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_google_account-enquete2025.pdf)<br/>
-[Excelの操作（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_excel_basic.pdf)<br/>
-[Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2025/raw/main/todoran.xlsx)<br/>
-[例題　Excelでグラフ描画、基本計算（Excel）](https://github.com/nsaku/kait2025/raw/main/exercise1_graph_calc.xlsx)<br/>
+[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_google_account-enquete2026.pdf)<br/>
+[Excelの操作（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_excel_basic.pdf)<br/>
+[Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Sample_Todoran.xlsx)<br/>
+[例題　Excelでグラフ描画、基本計算（Excel）](https://github.com/nsaku/kait2025/raw/main/Excel_Exercise1_Graph_Calc.xlsx)<br/>
 
+
+
+<!--
 ### データ
 
 [身長データとヒストグラム（要PW, ZIP）](https://github.com/nsaku/kait2025/raw/main/2025_shincho_data.zip)<br/>
 [統計に関するイメージとパレート図（要PW, ZIP）](https://github.com/nsaku/kait2025/raw/main/2025_tokei_image.zip)<br/>
-
+-->
 
 ## 2日目 (8月5日）：確率分布の使い方、プログラミング
 
