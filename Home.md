@@ -10,7 +10,7 @@
 
 ### 補足資料
 
-[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinkou_doutai.pdf)<br/>
+[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinko_doutai.pdf)<br/>
 [令和7年厚生労働統計のあらまし（PDF）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)<br/>
 
 [Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_google_account-enquete2026.pdf)<br/>
