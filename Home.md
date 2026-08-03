@@ -1,6 +1,6 @@
 # 2026年度 講義資料
 
-[全日分の講義資料（PDF）](https://github.com/nsaku/kait2026/raw/main/2026_lecture_all.pdf)
+[全日分の講義資料（PDF, 11.3 MB）](https://github.com/nsaku/kait2026/raw/main/2026_lecture_all.pdf)
 
 ## 1日目（8月4日）：データの見える化、統計の基本
 
@@ -10,11 +10,11 @@
 
 ### 補足資料
 
-[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinko_doutai.pdf)<br/>
-[令和7年厚生労働統計のあらまし（PDF）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)<br/>
+[令和6年人口動態統計（PDF, 8.4 MB）](https://github.com/nsaku/kait2026/raw/main/R6_jinko_doutai.pdf)<br/>
+[令和7年厚生労働統計のあらまし（PDF, 2.9 MB）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)<br/>
 
-[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_google_account-enquete2026.pdf)<br/>
-[Excelの操作（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_excel_basic.pdf)<br/>
+[Googleアカウントとアンケートの作り方、公開方法（PDF, 1.1 MB）](https://github.com/nsaku/kait2026/raw/main/sup_google_account-enquete2026.pdf)<br/>
+[Excelの操作（PDF, 1.9 MB）](https://github.com/nsaku/kait2026/raw/main/sup_excel_basic.pdf)<br/>
 [Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Sample_Todoran.xlsx)<br/>
 [例題　Excelでグラフ描画、基本計算（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Exercise1_Graph_Calc.xlsx)<br/>
 
@@ -34,7 +34,7 @@
 ### 資料
 
 [例題　検定・分布の計算（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Exercise2_Bunpu_Kentei.xlsx)<br/>
-[Google ColaboratoryでPython（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_python_colab.pdf)<br/>
+[Google ColaboratoryでPython（PDF, 1.7 MB）](https://github.com/nsaku/kait2026/raw/main/sup_python_colab.pdf)<br/>
 
 ## 3日目 (8月6日）：検定、分散分析、多変量解析の雰囲気
 
@@ -46,7 +46,7 @@
 ### 資料
 
 [例題　分散分析、カイ二乗検定計算（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Exercise3_ANOVA_Chi-squared.xlsx)<br/>
-[（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2026/raw/main/sup_metaboanalyst.pdf) <br/>
+[（参考）MetaboAnalystによる多変量解析（PDF, 1.1 MB）](https://github.com/nsaku/kait2026/raw/main/sup_metaboanalyst.pdf) <br/>
 
 <!--
 ### データ
@@ -78,13 +78,12 @@
 
 ## 統計サイト
 
-[厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)<br/>
+[厚生労働省 統計ページ](https://www.mhlw.go.jp/toukei_hakusho/toukei/)<br/>
 [政府統計 e-Stat](https://www.e-stat.go.jp/)<br/>
 [都道府県別統計とランキングで見る県民性](https://todo-ran.com/)<br/>
 [FAO](http://www.fao.org/home/en/)<br/>
 [FAOの統計サイト](https://www.fao.org/faostat/en/)<br/>
-[WHO](https://www.who.int/)<br/>
 
 ## 動画教材
-[3brown 1blue Japan](https://www.youtube.com/@3Blue1BrownJapan)<br/>
+[YouTube: 3brown 1blue Japan](https://www.youtube.com/@3Blue1BrownJapan)<br/>
 
