@@ -1,6 +1,6 @@
 # 2026年度 講義資料
 
-[全日分の講義資料（PDF）](https://github.com/nsaku/kait2025/raw/main/2025_lecture_all.pdf)
+[全日分の講義資料（PDF）](https://github.com/nsaku/kait2026/raw/main/2026_lecture_all.pdf)
 
 ## 1日目（8月4日）：データの見える化、統計の基本
 
