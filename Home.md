@@ -10,8 +10,8 @@
 
 ### 補足資料
 
-[平成30年我が国の人口動態（要PW, ZIP）](https://github.com/nsaku/kait2025/raw/main/81-1a2.zip)<br/>
-[令和6年人口動態統計月報年計（概数）の概況（PDF）](https://github.com/nsaku/kait2025/raw/main/gaikyouR6.pdf)
+[令和6年人口動態統計（PDF）](https://github.com/nsaku/kait2026/raw/main/R6_jinkou_doutai.pdf)
+[令和7年厚生労働統計のあらまし（PDF）](https://github.com/nsaku/kait2026/raw/main/R7_kourou_aramashi.pdf)
 
 [Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_google_account-enquete2025.pdf)<br/>
 [Excelの操作（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_excel_basic.pdf)<br/>
