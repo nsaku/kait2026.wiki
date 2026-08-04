@@ -18,12 +18,10 @@
 [Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Sample_Todoran.xlsx)<br/>
 [例題　Excelでグラフ描画、基本計算（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Exercise1_Graph_Calc.xlsx)<br/>
 
-<!--
 ### データ
 
 [身長データとヒストグラム（要PW, ZIP）](https://github.com/nsaku/kait2026/raw/main/shincho_data_2026.zip)<br/>
 
--->
 
 ## 2日目 (8月5日）：確率分布の使い方、プログラミング
 
