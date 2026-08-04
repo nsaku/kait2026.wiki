@@ -21,8 +21,8 @@
 <!--
 ### データ
 
-[身長データとヒストグラム（要PW, ZIP）](https://github.com/nsaku/kait2026/raw/main/2025_shincho_data.zip)<br/>
-[統計に関するイメージとパレート図（要PW, ZIP）](https://github.com/nsaku/kait2026/raw/main/2025_tokei_image.zip)<br/>
+[身長データとヒストグラム（要PW, ZIP）](https://github.com/nsaku/kait2026/raw/main/shincho_data_2026.zip)<br/>
+
 -->
 
 ## 2日目 (8月5日）：確率分布の使い方、プログラミング
