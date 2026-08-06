@@ -46,11 +46,9 @@
 [例題　分散分析、カイ二乗検定計算（Excel）](https://github.com/nsaku/kait2026/raw/main/Excel_Exercise3_ANOVA_Chi-squared.xlsx)<br/>
 [（参考）MetaboAnalystによる多変量解析（PDF, 1.1 MB）](https://github.com/nsaku/kait2026/raw/main/sup_metaboanalyst.pdf) <br/>
 
-<!--
 ### データ
 
-[お好みアンケート集計結果（要PW、ZIP）](https://github.com/nsaku/kait2025/raw/main/2025_okonomi_data.zip)<br/>
--->
+[お好みアンケート集計結果（要PW、ZIP）](https://github.com/nsaku/kait2026/raw/main/okonomi_data.zip)<br/>
 
 ## 4日目 (8月7日）：補足、発表会
 
