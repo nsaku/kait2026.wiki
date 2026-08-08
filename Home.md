@@ -60,7 +60,7 @@
 
 ### データ
 
-[各班の発表会スライド（要PW、ZIP 52 MB）](https://sakura-kagaku.net/kait/2026/happyokai_slides.zip)<br/>
+[各班の発表会スライド（要PW、ZIP 17 MB）](https://sakura-kagaku.net/kait/2026/happyokai_slides.zip)<br/>
 ユーザー名、パスワードを入れてアクセスすると、zipファイルが自動的にダウンロードされます。zipファイルの解凍にもパスワードが必要です。</br>
 
 # 主要なサイト
